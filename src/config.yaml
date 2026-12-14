@@ -1,0 +1,19 @@
+# Paths relative to the RAG project folder.
+documents_dir: data
+output_dir: output
+chat_model: gpt-5-mini
+retrieval_top_k: 8
+chunk_max_words: 280
+chunk_overlap_words: 40
+section_headings:
+  - Plot
+  - Cast
+  - Development
+  - Writing
+  - Casting
+  - Filming
+  - Marketing
+  - Release
+  - Theatrical
+  - Home media
+  - Box office

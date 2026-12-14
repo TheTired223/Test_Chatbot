@@ -1,0 +1,6 @@
+PyMuPDF==1.26.7
+PyYAML==6.0.3
+scikit-learn==1.9.1
+ipykernel==7.4.0
+openai>=2,<3
+streamlit>=1.50,<2
