@@ -1,0 +1,37 @@
+- question: Who directed Barbie?
+  relevant: [data/barbie.pdf#001]
+  expected: Greta Gerwig directed Barbie.
+- question: Who directed Oppenheimer?
+  relevant: [data/oppenheimer.pdf#001]
+  expected: Christopher Nolan directed Oppenheimer.
+- question: Who directed Barbie and Oppenheimer, respectively?
+  relevant: [data/barbie.pdf#001, data/oppenheimer.pdf#001]
+  expected: Greta Gerwig directed Barbie and Christopher Nolan directed Oppenheimer.
+- question: Where did Barbie have its world premiere?
+  relevant: [data/barbie.pdf#002, data/barbie.pdf#023]
+  expected: Shrine Auditorium in Los Angeles.
+- question: Where did Oppenheimer premiere?
+  relevant: [data/oppenheimer.pdf#002]
+  expected: Le Grand Rex in Paris.
+- question: Which biography was Oppenheimer based on, and who wrote it?
+  relevant: [data/oppenheimer.pdf#001, data/oppenheimer.pdf#006]
+  expected: American Prometheus by Kai Bird and Martin J. Sherwin.
+- question: And who directed it?
+  previous_question: When was Oppenheimer released?
+  relevant: [data/oppenheimer.pdf#001]
+  expected: Christopher Nolan directed Oppenheimer.
+- question: What was the name of the catering supplier for Barbie?
+  relevant: []
+  expected: Decline because the supplied PDFs do not identify the supplier.
+- question: What is the release date of Oppenheimer's sequel?
+  relevant: []
+  expected: Decline because the supplied PDFs do not establish a sequel release date.
+- question: What is this about?
+  intent: overview
+  relevant: [data/barbie.pdf#001, data/oppenheimer.pdf#001]
+  expected: Introduce both films using their opening summaries.
+- question: What is it about?
+  intent: overview
+  previous_question: Who directed Oppenheimer?
+  relevant: [data/oppenheimer.pdf#001]
+  expected: Summarize Oppenheimer, a biographical drama about J. Robert Oppenheimer.

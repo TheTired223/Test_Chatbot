@@ -1,8 +1,17 @@
 # Paths relative to the RAG project folder.
 documents_dir: data
 output_dir: output
-chat_model: gpt-5-mini
+chat_model: gpt-6-luna
 retrieval_top_k: 8
+retrieval_mode: hybrid # tfidf, bm25, or hybrid
+embedding_model: text-embedding-3-small
+dense_min_cosine: 0.30
+context_max_words: 1800
+stream_responses: false
+verify_claims: true
+ocr_scanned_pages: false
+extract_tables: false
+column_split: null # Optional x-coordinate in PDF points for two-column documents
 chunk_max_words: 280
 chunk_overlap_words: 40
 section_headings:
